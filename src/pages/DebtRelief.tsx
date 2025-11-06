@@ -309,6 +309,185 @@ const DebtRelief = () => {
         </div>
       </section>
 
+      {/* SECTION A: TYPES OF DEBT WE CAN HELP WITH */}
+      <section className="bg-white py-16 md:py-24 px-6 md:px-8">
+        <div className="max-w-7xl mx-auto">
+          
+          <h2 className="text-3xl md:text-4xl font-bold text-[#3E3E3E] mb-4 text-center">
+            Types of Debt We Can Help Settle
+          </h2>
+          
+          <p className="text-lg text-gray-600 mb-12 text-center max-w-3xl mx-auto">
+            Our debt relief program specializes in negotiating unsecured debts. Here's what we can help you resolve:
+          </p>
+          
+          {/* Two-Column Debt Types */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
+            
+            {/* Column 1: Banks, Creditors & Delinquencies */}
+            <div className="bg-gradient-to-br from-[#f8d899] to-[#E5D2AF] rounded-lg p-8 border-2 border-[#bb9446]">
+              <div className="flex items-center gap-3 mb-6">
+                <span className="text-4xl">🏦</span>
+                <h3 className="text-2xl font-bold text-[#3E3E3E]">
+                  Banks, Creditors & Delinquencies
+                </h3>
+              </div>
+              <ul className="space-y-3 text-gray-700">
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Credit Card Debt</strong>
+                    <div className="text-sm text-gray-600">High-interest credit cards, store cards, retail cards</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Payday Loans</strong>
+                    <div className="text-sm text-gray-600">Short-term, high-interest cash advance loans</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Medical Debt</strong>
+                    <div className="text-sm text-gray-600">Hospital bills, doctor bills, medical procedures</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Private Student Loans</strong>
+                    <div className="text-sm text-gray-600">Non-federal student loans (federal loans not eligible)</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Personal Loans</strong>
+                    <div className="text-sm text-gray-600">Unsecured personal loans from banks or online lenders</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Lines of Credit</strong>
+                    <div className="text-sm text-gray-600">Unsecured personal lines of credit</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Personal Business Debts</strong>
+                    <div className="text-sm text-gray-600">Unsecured business debts personally guaranteed</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            
+            {/* Column 2: Judgements, Collections & Deficiencies */}
+            <div className="bg-gradient-to-br from-[#f8d899] to-[#E5D2AF] rounded-lg p-8 border-2 border-[#bb9446]">
+              <div className="flex items-center gap-3 mb-6">
+                <span className="text-4xl">⚖️</span>
+                <h3 className="text-2xl font-bold text-[#3E3E3E]">
+                  Judgements, Collections & Deficiencies
+                </h3>
+              </div>
+              <ul className="space-y-3 text-gray-700">
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Collection Accounts</strong>
+                    <div className="text-sm text-gray-600">Debts sent to collection agencies</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Auto Loan Deficiencies</strong>
+                    <div className="text-sm text-gray-600">Balance owed after vehicle repossession and sale</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Mortgage Deficiencies</strong>
+                    <div className="text-sm text-gray-600">Balance owed after foreclosure and home sale</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Charged-Off Accounts</strong>
+                    <div className="text-sm text-gray-600">Debts written off by creditors but still collectible</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Cellular/Utility Debt</strong>
+                    <div className="text-sm text-gray-600">Unpaid cell phone, cable, internet bills</div>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <strong className="text-[#3E3E3E]">Civil Judgements</strong>
+                    <div className="text-sm text-gray-600">Court-ordered debt judgements (case-by-case basis)</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            
+          </div>
+          
+          {/* What We CANNOT Settle */}
+          <div className="bg-red-50 border-2 border-red-300 rounded-lg p-8 max-w-4xl mx-auto">
+            <div className="flex items-start gap-4">
+              <span className="text-5xl">🚫</span>
+              <div className="flex-1">
+                <h3 className="text-2xl font-bold text-[#3E3E3E] mb-4">
+                  Debts We Cannot Settle
+                </h3>
+                <p className="text-gray-700 mb-4">
+                  Debt relief programs work specifically for <strong>unsecured debts</strong>. The following types of debt are <strong>NOT eligible</strong> for settlement:
+                </p>
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-gray-700">
+                  <li className="flex items-start gap-2">
+                    <span className="text-red-500">✗</span>
+                    <span>Mortgages (current home loans)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-red-500">✗</span>
+                    <span>Auto loans (current car payments)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-red-500">✗</span>
+                    <span>Federal student loans</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-red-500">✗</span>
+                    <span>IRS tax debt</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-red-500">✗</span>
+                    <span>Child support / alimony</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-red-500">✗</span>
+                    <span>Court fines and fees</span>
+                  </li>
+                </ul>
+                <p className="text-sm text-gray-600 mt-4 italic">
+                  <strong>Note:</strong> While we can't settle secured debts like mortgages or auto loans, we CAN negotiate deficiency balances after repossession or foreclosure.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
       {/* SECTION 3: HOW IT WORKS */}
       <section className="bg-gradient-to-b from-gray-50 to-white py-16 md:py-24 px-6 md:px-8">
         <div className="max-w-7xl mx-auto">
@@ -569,6 +748,225 @@ const DebtRelief = () => {
             </div>
 
           </div>
+        </div>
+      </section>
+
+      {/* SECTION B: WE SUPPORT YOU EVERY STEP */}
+      <section className="bg-[#E5D2AF] py-16 md:py-24 px-6 md:px-8">
+        <div className="max-w-7xl mx-auto">
+          
+          <h2 className="text-3xl md:text-4xl font-bold text-[#3E3E3E] mb-4 text-center">
+            We Support You Every Step of the Way
+          </h2>
+          
+          <p className="text-lg text-gray-600 mb-12 text-center max-w-3xl mx-auto">
+            Our certified debt specialists are dedicated to your success—from the first consultation to your final settlement.
+          </p>
+          
+          {/* 3-Column Support Features */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            {/* Feature 1: Understanding Your Needs */}
+            <div className="bg-white rounded-lg p-8 shadow-lg">
+              <div className="text-5xl mb-4 text-center">🤝</div>
+              <h3 className="text-xl font-bold text-[#3E3E3E] mb-4 text-center">
+                Understanding Financial Needs
+              </h3>
+              <p className="text-gray-700 leading-relaxed">
+                We understand that debt relief may not be suitable for everyone. Therefore, we thoroughly assess your unique debt situation to determine if debt relief is the appropriate choice for you. During your free consultation, we'll evaluate all your options—including debt consolidation and other alternatives—to ensure you're making the best decision for your circumstances.
+              </p>
+            </div>
+            
+            {/* Feature 2: Expert Negotiators */}
+            <div className="bg-white rounded-lg p-8 shadow-lg border-2 border-[#bb9446]">
+              <div className="text-5xl mb-4 text-center">💼</div>
+              <h3 className="text-xl font-bold text-[#3E3E3E] mb-4 text-center">
+                Negotiating The Best Settlements
+              </h3>
+              <p className="text-gray-700 leading-relaxed">
+                Our team of skilled negotiators is dedicated to securing the most favorable debt settlements on your behalf. With extensive experience and expertise, we diligently negotiate with thousands of creditors to ensure you receive the best possible outcomes. We leverage our established relationships with major creditors to achieve savings that average 40-50% of enrolled debt.
+              </p>
+            </div>
+            
+            {/* Feature 3: Always Available */}
+            <div className="bg-white rounded-lg p-8 shadow-lg">
+              <div className="text-5xl mb-4 text-center">📞</div>
+              <h3 className="text-xl font-bold text-[#3E3E3E] mb-4 text-center">
+                Always Supporting Your Success
+              </h3>
+              <p className="text-gray-700 leading-relaxed">
+                Our certified Debt Specialists are available <strong>every day of the week</strong>, ensuring that you have access to the answers, guidance, and support you require, whenever you need it. Whether you have questions about your settlement progress, need to adjust your monthly deposit, or simply want reassurance—we're here for you.
+              </p>
+            </div>
+            
+          </div>
+          
+          {/* Additional Support Elements */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12 max-w-4xl mx-auto">
+            
+            <div className="bg-white rounded-lg p-6 shadow-md">
+              <div className="flex items-center gap-3 mb-3">
+                <span className="text-3xl">✅</span>
+                <h4 className="text-lg font-bold text-[#3E3E3E]">IAPDA Certified</h4>
+              </div>
+              <p className="text-sm text-gray-700">
+                Our debt specialists are certified by the International Association of Professional Debt Arbitrators (IAPDA), ensuring the highest standards of ethical practices and negotiation expertise.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg p-6 shadow-md">
+              <div className="flex items-center gap-3 mb-3">
+                <span className="text-3xl">🎓</span>
+                <h4 className="text-lg font-bold text-[#3E3E3E]">Ongoing Education</h4>
+              </div>
+              <p className="text-sm text-gray-700">
+                Throughout your program, we provide educational resources to help you understand the debt relief process, improve financial literacy, and build habits that prevent future debt problems.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg p-6 shadow-md">
+              <div className="flex items-center gap-3 mb-3">
+                <span className="text-3xl">📊</span>
+                <h4 className="text-lg font-bold text-[#3E3E3E]">Transparent Progress Tracking</h4>
+              </div>
+              <p className="text-sm text-gray-700">
+                Access your dedicated account online 24/7 to track your savings progress, review settlement offers, and monitor your journey to becoming debt-free.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg p-6 shadow-md">
+              <div className="flex items-center gap-3 mb-3">
+                <span className="text-3xl">🔒</span>
+                <h4 className="text-lg font-bold text-[#3E3E3E]">Your Money, Your Control</h4>
+              </div>
+              <p className="text-sm text-gray-700">
+                Your monthly deposits go into a dedicated savings account <strong>in your name</strong>, under your control. You can withdraw from the program at any time and receive all your funds (minus earned fees and third-party costs).
+              </p>
+            </div>
+            
+          </div>
+          
+        </div>
+      </section>
+
+      {/* SECTION C: SUCCESS STORIES & TESTIMONIALS */}
+      <section className="bg-white py-16 md:py-24 px-6 md:px-8">
+        <div className="max-w-6xl mx-auto">
+          
+          <h2 className="text-3xl md:text-4xl font-bold text-[#3E3E3E] mb-4 text-center">
+            Real Families, Real Debt Freedom
+          </h2>
+          
+          <p className="text-lg text-gray-600 mb-12 text-center">
+            See how our debt relief program helped these families escape crushing debt and rebuild their financial lives.
+          </p>
+          
+          {/* Testimonials Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            
+            {/* Testimonial 1 */}
+            <div className="bg-[#f8d899] rounded-lg p-6 shadow-md">
+              <div className="flex gap-1 mb-4">
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+              </div>
+              <p className="text-gray-700 mb-4 italic leading-relaxed">
+                "After my divorce, I had $52,000 in credit card debt and couldn't even make the minimum payments. I was terrified of bankruptcy. Mesa Group's debt relief program settled my debts for $22,000—saving me $30,000. I was debt-free in 28 months instead of 20+ years."
+              </p>
+              <div className="pt-4 border-t border-yellow-300">
+                <p className="font-semibold text-[#3E3E3E]">Patricia M.</p>
+                <p className="text-sm text-gray-600">$52,000 debt • Settled for $22,000 • Saved $30,000</p>
+              </div>
+            </div>
+            
+            {/* Testimonial 2 */}
+            <div className="bg-[#f8d899] rounded-lg p-6 shadow-md">
+              <div className="flex gap-1 mb-4">
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+              </div>
+              <p className="text-gray-700 mb-4 italic leading-relaxed">
+                "Medical bills from my wife's surgery put us $38,000 in debt. Between that and credit cards, we were drowning. The negotiators got settlements on every single account—we paid $17,500 total instead of $38,000. The stress relief alone was worth it."
+              </p>
+              <div className="pt-4 border-t border-yellow-300">
+                <p className="font-semibold text-[#3E3E3E]">Robert & Linda K.</p>
+                <p className="text-sm text-gray-600">$38,000 debt • Settled for $17,500 • Saved $20,500</p>
+              </div>
+            </div>
+            
+            {/* Testimonial 3 */}
+            <div className="bg-[#f8d899] rounded-lg p-6 shadow-md">
+              <div className="flex gap-1 mb-4">
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+                <span className="text-yellow-500 text-xl">⭐</span>
+              </div>
+              <p className="text-gray-700 mb-4 italic leading-relaxed">
+                "I lost my job during COVID and fell behind on everything. Collection calls were constant. Mesa Group stopped the harassment and negotiated settlements on my $29,000 debt for $13,000. My credit has already recovered and I'm rebuilding my savings now."
+              </p>
+              <div className="pt-4 border-t border-yellow-300">
+                <p className="font-semibold text-[#3E3E3E]">James T.</p>
+                <p className="text-sm text-gray-600">$29,000 debt • Settled for $13,000 • Saved $16,000</p>
+              </div>
+            </div>
+            
+          </div>
+          
+          {/* Stats */}
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+            <div className="text-center">
+              <div className="text-5xl font-bold text-[#bb9446] mb-2">43%</div>
+              <div className="text-gray-700">Average debt reduction</div>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl font-bold text-[#bb9446] mb-2">5-7 mos</div>
+              <div className="text-gray-700">To first settlement</div>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl font-bold text-[#bb9446] mb-2">20-48</div>
+              <div className="text-gray-700">Months to debt-free</div>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl font-bold text-[#bb9446] mb-2">$0</div>
+              <div className="text-gray-700">Upfront fees</div>
+            </div>
+          </div>
+          
+          {/* Before/After Comparison Visual */}
+          <div className="bg-[#E5D2AF] rounded-lg p-8 max-w-5xl mx-auto">
+            <h3 className="text-2xl font-bold text-[#3E3E3E] mb-6 text-center">
+              Average Client Results
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="bg-white rounded-lg p-6 text-center">
+                <div className="text-4xl font-bold text-red-600 mb-2">$35,000</div>
+                <div className="text-sm text-gray-600 mb-4">Starting Debt (Average)</div>
+                <div className="text-xl font-semibold text-red-600">$850/mo</div>
+                <div className="text-xs text-gray-600">Minimum payments (unaffordable)</div>
+              </div>
+              <div className="bg-white rounded-lg p-6 text-center border-2 border-[#bb9446]">
+                <div className="text-4xl font-bold text-green-600 mb-2">$15,400</div>
+                <div className="text-sm text-gray-600 mb-4">Settled For (43% savings)</div>
+                <div className="text-xl font-semibold text-green-600">$450/mo</div>
+                <div className="text-xs text-gray-600">Program deposit (affordable)</div>
+              </div>
+              <div className="bg-white rounded-lg p-6 text-center">
+                <div className="text-4xl font-bold text-[#bb9446] mb-2">$19,600</div>
+                <div className="text-sm text-gray-600 mb-4">Total Savings</div>
+                <div className="text-xl font-semibold text-[#bb9446]">34 mos</div>
+                <div className="text-xs text-gray-600">Average time to debt-free</div>
+              </div>
+            </div>
+          </div>
+          
         </div>
       </section>
 

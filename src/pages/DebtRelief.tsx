@@ -1,5 +1,9 @@
 import { Button } from "@/components/ui/button";
-import { CheckCircle, AlertCircle, ArrowRight, Shield, Clock, TrendingDown, Users, Phone, Calculator } from "lucide-react";
+import { 
+  CheckCircle, AlertCircle, ArrowRight, Shield, Clock, TrendingDown, Users, Phone, Calculator,
+  Frown, Smile, Banknote, Heart, PhoneCall, Scale, XCircle, Sunrise, Building2,
+  Handshake, Briefcase, GraduationCap, BarChart, Lock, Star, DollarSign
+} from "lucide-react";
 
 const DebtRelief = () => {
   const handleCTAClick = () => {
@@ -90,7 +94,7 @@ const DebtRelief = () => {
                 <div className="mb-6">
                   <div className="text-sm font-semibold text-gray-600 mb-3 flex items-center justify-between">
                     <span>BEFORE: Drowning in Debt</span>
-                    <span className="text-2xl">😰</span>
+                    <Frown className="w-6 h-6 text-red-600" />
                   </div>
                   <div className="bg-red-50 p-4 rounded-lg border-2 border-red-200">
                     <div className="space-y-2 text-sm">
@@ -123,7 +127,7 @@ const DebtRelief = () => {
                 <div>
                   <div className="text-sm font-semibold text-gray-600 mb-3 flex items-center justify-between">
                     <span>AFTER: Debt Relief Program</span>
-                    <span className="text-2xl">😌</span>
+                    <Smile className="w-6 h-6 text-green-600" />
                   </div>
                   <div className="bg-green-50 p-4 rounded-lg border-2 border-green-500">
                     <div className="space-y-2 text-sm">
@@ -178,7 +182,9 @@ const DebtRelief = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
             
             <div className="bg-gradient-to-br from-red-50 to-orange-50 rounded-lg p-6 text-center shadow-md border-2 border-red-200 hover:shadow-lg transition">
-              <div className="text-5xl mb-4">💸</div>
+        <div className="flex justify-center mb-4">
+          <Banknote className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-lg font-bold text-[#3E3E3E] mb-3">
                 Can't Afford Minimum Payments
               </h3>
@@ -188,7 +194,9 @@ const DebtRelief = () => {
             </div>
             
             <div className="bg-gradient-to-br from-orange-50 to-yellow-50 rounded-lg p-6 text-center shadow-md border-2 border-orange-200 hover:shadow-lg transition">
-              <div className="text-5xl mb-4">😔</div>
+        <div className="flex justify-center mb-4">
+          <Heart className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-lg font-bold text-[#3E3E3E] mb-3">
                 Experienced Major Hardship
               </h3>
@@ -198,7 +206,9 @@ const DebtRelief = () => {
             </div>
             
             <div className="bg-gradient-to-br from-yellow-50 to-green-50 rounded-lg p-6 text-center shadow-md border-2 border-yellow-200 hover:shadow-lg transition">
-              <div className="text-5xl mb-4">📱</div>
+        <div className="flex justify-center mb-4">
+          <PhoneCall className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-lg font-bold text-[#3E3E3E] mb-3">
                 Behind on Payments
               </h3>
@@ -208,7 +218,9 @@ const DebtRelief = () => {
             </div>
             
             <div className="bg-gradient-to-br from-green-50 to-teal-50 rounded-lg p-6 text-center shadow-md border-2 border-green-200 hover:shadow-lg transition">
-              <div className="text-5xl mb-4">⚖️</div>
+        <div className="flex justify-center mb-4">
+          <Scale className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-lg font-bold text-[#3E3E3E] mb-3">
                 Considering Bankruptcy
               </h3>
@@ -218,7 +230,9 @@ const DebtRelief = () => {
             </div>
             
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg p-6 text-center shadow-md border-2 border-blue-200 hover:shadow-lg transition">
-              <div className="text-5xl mb-4">🚫</div>
+        <div className="flex justify-center mb-4">
+          <XCircle className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-lg font-bold text-[#3E3E3E] mb-3">
                 Can't Qualify for Loans
               </h3>
@@ -228,7 +242,9 @@ const DebtRelief = () => {
             </div>
             
             <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg p-6 text-center shadow-md border-2 border-purple-200 hover:shadow-lg transition">
-              <div className="text-5xl mb-4">🌅</div>
+        <div className="flex justify-center mb-4">
+          <Sunrise className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-lg font-bold text-[#3E3E3E] mb-3">
                 Need a Fresh Start
               </h3>
@@ -327,7 +343,7 @@ const DebtRelief = () => {
             {/* Column 1: Banks, Creditors & Delinquencies */}
             <div className="bg-gradient-to-br from-[#f8d899] to-[#E5D2AF] rounded-lg p-8 border-2 border-[#bb9446]">
               <div className="flex items-center gap-3 mb-6">
-                <span className="text-4xl">🏦</span>
+                <Building2 className="w-10 h-10" style={{ color: '#bb9446' }} />
                 <h3 className="text-2xl font-bold text-[#3E3E3E]">
                   Banks, Creditors & Delinquencies
                 </h3>
@@ -388,7 +404,7 @@ const DebtRelief = () => {
             {/* Column 2: Judgements, Collections & Deficiencies */}
             <div className="bg-gradient-to-br from-[#f8d899] to-[#E5D2AF] rounded-lg p-8 border-2 border-[#bb9446]">
               <div className="flex items-center gap-3 mb-6">
-                <span className="text-4xl">⚖️</span>
+                <Scale className="w-10 h-10" style={{ color: '#bb9446' }} />
                 <h3 className="text-2xl font-bold text-[#3E3E3E]">
                   Judgements, Collections & Deficiencies
                 </h3>
@@ -444,7 +460,7 @@ const DebtRelief = () => {
           {/* What We CANNOT Settle */}
           <div className="bg-red-50 border-2 border-red-300 rounded-lg p-8 max-w-4xl mx-auto">
             <div className="flex items-start gap-4">
-              <span className="text-5xl">🚫</span>
+              <XCircle className="w-12 h-12 flex-shrink-0" style={{ color: '#EF4444' }} />
               <div className="flex-1">
                 <h3 className="text-2xl font-bold text-[#3E3E3E] mb-4">
                   Debts We Cannot Settle
@@ -768,7 +784,9 @@ const DebtRelief = () => {
             
             {/* Feature 1: Understanding Your Needs */}
             <div className="bg-white rounded-lg p-8 shadow-lg">
-              <div className="text-5xl mb-4 text-center">🤝</div>
+        <div className="flex justify-center mb-4">
+          <Handshake className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-xl font-bold text-[#3E3E3E] mb-4 text-center">
                 Understanding Financial Needs
               </h3>
@@ -779,7 +797,9 @@ const DebtRelief = () => {
             
             {/* Feature 2: Expert Negotiators */}
             <div className="bg-white rounded-lg p-8 shadow-lg border-2 border-[#bb9446]">
-              <div className="text-5xl mb-4 text-center">💼</div>
+        <div className="flex justify-center mb-4">
+          <Briefcase className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-xl font-bold text-[#3E3E3E] mb-4 text-center">
                 Negotiating The Best Settlements
               </h3>
@@ -790,7 +810,9 @@ const DebtRelief = () => {
             
             {/* Feature 3: Always Available */}
             <div className="bg-white rounded-lg p-8 shadow-lg">
-              <div className="text-5xl mb-4 text-center">📞</div>
+        <div className="flex justify-center mb-4">
+          <Phone className="w-12 h-12" style={{ color: '#bb9446' }} />
+        </div>
               <h3 className="text-xl font-bold text-[#3E3E3E] mb-4 text-center">
                 Always Supporting Your Success
               </h3>
@@ -806,7 +828,7 @@ const DebtRelief = () => {
             
             <div className="bg-white rounded-lg p-6 shadow-md">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-3xl">✅</span>
+                <CheckCircle className="w-8 h-8 text-green-500" />
                 <h4 className="text-lg font-bold text-[#3E3E3E]">IAPDA Certified</h4>
               </div>
               <p className="text-sm text-gray-700">
@@ -816,7 +838,7 @@ const DebtRelief = () => {
             
             <div className="bg-white rounded-lg p-6 shadow-md">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-3xl">🎓</span>
+                <GraduationCap className="w-8 h-8" style={{ color: '#bb9446' }} />
                 <h4 className="text-lg font-bold text-[#3E3E3E]">Ongoing Education</h4>
               </div>
               <p className="text-sm text-gray-700">
@@ -826,7 +848,7 @@ const DebtRelief = () => {
             
             <div className="bg-white rounded-lg p-6 shadow-md">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-3xl">📊</span>
+                <BarChart className="w-8 h-8" style={{ color: '#bb9446' }} />
                 <h4 className="text-lg font-bold text-[#3E3E3E]">Transparent Progress Tracking</h4>
               </div>
               <p className="text-sm text-gray-700">
@@ -836,7 +858,7 @@ const DebtRelief = () => {
             
             <div className="bg-white rounded-lg p-6 shadow-md">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-3xl">🔒</span>
+                <Lock className="w-8 h-8" style={{ color: '#bb9446' }} />
                 <h4 className="text-lg font-bold text-[#3E3E3E]">Your Money, Your Control</h4>
               </div>
               <p className="text-sm text-gray-700">
@@ -866,13 +888,13 @@ const DebtRelief = () => {
             
             {/* Testimonial 1 */}
             <div className="bg-[#f8d899] rounded-lg p-6 shadow-md">
-              <div className="flex gap-1 mb-4">
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-              </div>
+        <div className="flex gap-1 mb-4">
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+        </div>
               <p className="text-gray-700 mb-4 italic leading-relaxed">
                 "After my divorce, I had $52,000 in credit card debt and couldn't even make the minimum payments. I was terrified of bankruptcy. Mesa Group's debt relief program settled my debts for $22,000—saving me $30,000. I was debt-free in 28 months instead of 20+ years."
               </p>
@@ -884,13 +906,13 @@ const DebtRelief = () => {
             
             {/* Testimonial 2 */}
             <div className="bg-[#f8d899] rounded-lg p-6 shadow-md">
-              <div className="flex gap-1 mb-4">
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-              </div>
+        <div className="flex gap-1 mb-4">
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+        </div>
               <p className="text-gray-700 mb-4 italic leading-relaxed">
                 "Medical bills from my wife's surgery put us $38,000 in debt. Between that and credit cards, we were drowning. The negotiators got settlements on every single account—we paid $17,500 total instead of $38,000. The stress relief alone was worth it."
               </p>
@@ -902,13 +924,13 @@ const DebtRelief = () => {
             
             {/* Testimonial 3 */}
             <div className="bg-[#f8d899] rounded-lg p-6 shadow-md">
-              <div className="flex gap-1 mb-4">
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-                <span className="text-yellow-500 text-xl">⭐</span>
-              </div>
+        <div className="flex gap-1 mb-4">
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+          <Star className="w-5 h-5 fill-[#f9c65d] text-[#f9c65d]" />
+        </div>
               <p className="text-gray-700 mb-4 italic leading-relaxed">
                 "I lost my job during COVID and fell behind on everything. Collection calls were constant. Mesa Group stopped the harassment and negotiated settlements on my $29,000 debt for $13,000. My credit has already recovered and I'm rebuilding my savings now."
               </p>
